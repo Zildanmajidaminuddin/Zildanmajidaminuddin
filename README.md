@@ -91,11 +91,17 @@
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Zildanmajidaminuddin&bg_color=0d1117&color=00BFFF&line=1E90FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+  <img
+    src="https://ghchart.rshah.org/2196F3/Zildanmajidaminuddin"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
 </p>
+
 
 ---
 
@@ -105,14 +111,11 @@
   <b>My GitHub contributions turned into arcade games!</b>
 </p>
 
+
 ### 👻 Pac-Man
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/pacman-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Game">
-  </picture>
+  <img src="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Game">
 </p>
 
 ### 🐍 Snake
@@ -130,6 +133,7 @@
 <p align="center">
   <i>Generated automatically with GitHub Actions.</i>
 </p>
+
 
 ---
 
@@ -156,9 +160,11 @@
   <img src="https://dummyimage.com/960x30/2196F3/2196F3.png" width="100%" height="30" alt="Blue stripe">
 </p>
 
+
 <p align="center">
-  <b>✨ Keep Learning. Keep Building. Keep Growing. Never Surrender! 🚀</b>
+  <img src="https://readme-typing-svg.demolab.com?font=Black+Ops+One&weight=900&size=30&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=WE+SAY+IT+LOUD%2C+WE+ARE+PROUD!" alt="We Say It Loud, We Are Proud">
 </p>
+
 
 <p align="center">
   <img src="https://dummyimage.com/960x30/009B3A/009B3A.png" width="100%" height="30" alt="Green stripe">
@@ -167,5 +173,5 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Black+Ops+One&weight=900&size=30&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=WE+SAY+IT+LOUD%2C+WE+ARE+PROUD!" alt="We Say It Loud, We Are Proud">
+  <b>✨ Keep Learning. Keep Building. Keep Growing. Never Surrender! 🚀</b>
 </p>
