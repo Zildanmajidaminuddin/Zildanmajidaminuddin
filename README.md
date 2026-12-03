@@ -171,7 +171,3 @@
   <img src="https://dummyimage.com/960x30/FFFF00/FFFF00.png" width="100%" height="30" alt="Yellow stripe">
   <img src="https://dummyimage.com/960x30/2196F3/2196F3.png" width="100%" height="30" alt="Blue stripe">
 </p>
-
-<p align="center">
-  <b>✨ Keep Learning. Keep Building. Keep Growing. Never Surrender! 🚀</b>
-</p>
