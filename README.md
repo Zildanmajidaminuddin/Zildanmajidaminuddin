@@ -2,7 +2,7 @@
 # 👋 Hi there, I'm Zildan M.A.!
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=650&lines=Universitas+Pasundan;Informatics+Engineering+Student;Web+Developer;Software+Engineer;Cybersecurity+Enthusiast;Technology+Enthusiast;PERSIB+BANDUNG" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2500&pause=800&color=00BFFF&center=true&vCenter=true&width=650&lines=Universitas+Pasundan;Informatics+Engineering+Student;Web+Developer;Software+Engineer;Cybersecurity+Enthusiast;Technology+Enthusiast" alt="Typing SVG" />
 </p>
 
 <p align="center">
