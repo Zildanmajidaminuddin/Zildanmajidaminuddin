@@ -9,22 +9,43 @@ on:
     branches:
       - main
 
+permissions:
+  contents: write
+
 jobs:
   generate:
-    permissions:
-      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
     steps:
-      - name: Generate Pac-Man, Snake, and Tetris
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Pac-Man
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: Zildanmajidaminuddin
-          games: "pacman,snake,tetris"
+          games: "pacman"
           hide_month_labels: "false"
 
-      - name: Publish generated SVG files
+      - name: Generate Snake
+        uses: leereilly/contribution-graph-art@v1
+        with:
+          github_user_name: Zildanmajidaminuddin
+          animation_mode: "snake"
+          output_path: dist/contribution-graph-snake.svg
+          palette: "github-dark"
+
+      - name: Generate Tetris
+        uses: leereilly/contribution-graph-art@v1
+        with:
+          github_user_name: Zildanmajidaminuddin
+          tetromino_count: "5"
+          output_path: dist/contribution-graph-tetrominoes.svg
+          palette: "github-dark"
+          animation_duration: "8"
+
+      - name: Publish generated games
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
