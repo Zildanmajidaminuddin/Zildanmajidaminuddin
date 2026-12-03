@@ -19,7 +19,8 @@
 - 🌱 Always learning new technologies and improving my programming skills.
 - 🔐 Interested in exploring cybersecurity and information technology.
 - 🎯 My goal is to become a skilled Software Engineer and Technology Professional.
-- ☠️ Never Surrender
+- 💙 Proud supporter of PERSIB Bandung!
+- 💀 Never Surrender!
 
 ---
 
@@ -64,16 +65,47 @@
 
 ---
 
+## 👾 Arcade Contribution Games
+
+### 👻 Pac-Man
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man Contribution Game" src="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/pacman-contribution-graph.svg" width="100%">
+  </picture>
+</p>
+
+### 🐍 Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/snake-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/snake-contribution-graph.svg">
+    <img alt="Snake Contribution Game" src="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/snake-contribution-graph.svg" width="100%">
+  </picture>
+</p>
+
+### 🟪 Tetris
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/tetris-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/tetris-contribution-graph.svg">
+    <img alt="Tetris Contribution Game" src="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/tetris-contribution-graph.svg" width="100%">
+  </picture>
+</p>
+
+---
+
 ## 📫 Connect With Me
 
 <p align="center">
   <a href="https://github.com/Zildanmajidaminuddin">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/">
+  <a href="https://www.instagram.com/zildnnn/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
@@ -91,13 +123,9 @@
 </p>
 
 <p align="center">
-  <img src="https://dummyimage.com/960x35/009B3A/009B3A.png" width="100%" height="35" alt="Green Bandung stripe" />
-  <img src="https://dummyimage.com/960x35/FFFF00/FFFF00.png" width="100%" height="35" alt="Yellow Bandung stripe" />
-  <img src="https://dummyimage.com/960x35/2196F3/2196F3.png" width="100%" height="35" alt="Blue Bandung stripe" />
-</p>
-
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Black+Ops+One&weight=900&size=30&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=WE+SAY+IT+LOUD%2C+WE+ARE+PROUD!" alt="We Say It Loud, We Are Proud" />
 </p>
 
+<p align="center">
+  <b>💀 BLUE BLOOD. ONE PRIDE. PERSIB BANDUNG! 💙</b>
+</p>
