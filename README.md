@@ -118,22 +118,6 @@
   <img src="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Game">
 </p>
 
-### 🐍 Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/contribution-graph-snake.svg" width="100%" alt="Snake Contribution Game">
-</p>
-
-### 🟪 Tetris
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Zildanmajidaminuddin/Zildanmajidaminuddin/output/contribution-graph-tetrominoes.svg" width="100%" alt="Tetris Contribution Game">
-</p>
-
-<p align="center">
-  <i>Generated automatically with GitHub Actions.</i>
-</p>
-
 
 ---
 
