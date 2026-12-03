@@ -1,5 +1,3 @@
-# 👋 Hi there, I'm Zildan M.A.!
-
 <!-- ================= HEADER ================= -->
 
 <p align="center">
